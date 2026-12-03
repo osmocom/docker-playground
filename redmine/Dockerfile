@@ -1,4 +1,4 @@
-FROM redmine:6.1.6
+FROM redmine:6.1.7
 
 RUN	apt-get update && \
 	apt-get -y upgrade && \
